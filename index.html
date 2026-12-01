@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mat-Riels Informatique — Matériel informatique & imprimantes en Algérie</title>
+  <meta name="description" content="Boutique informatique à Alger : ordinateurs, imprimantes laser et jet d'encre, écrans, composants et accessoires. Prix en dinars, livraison dans les 58 wilayas, paiement à la livraison.">
+  <meta property="og:title" content="Mat-Riels Informatique — matériel informatique en Algérie">
+  <meta property="og:description" content="Ordinateurs, imprimantes et accessoires au meilleur prix, livrés dans les 58 wilayas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Sprite d'icônes -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 7H6"/><circle cx="10" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.5 5 8 5c1.6 0 3 .8 4 2.1C13 5.8 14.4 5 16 5c2.5 0 4.5 2 4.5 4.6 0 3.7-3.5 6.9-8.5 10.9Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2m-8 0 1 13h8l1-13"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 10 4-2.5 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h3M13 17h7"/><circle cx="16" cy="7" r="2.4"/><circle cx="10" cy="17" r="2.4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="10" rx="1.5"/><path d="M2 19h20"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V4h10v4"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13h10v6H7z"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 10h2M11 10h2M15 10h2M7 14h10"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M4 9.5a12 12 0 0 1 16 0M7 13a8 8 0 0 1 10 0M10 16.5a4 4 0 0 1 4 0"/><circle cx="12" cy="19.5" r="1.3"/></symbol>
+    <symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="12" r="2.5"/><path d="M15 9h3M15 13h3"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h2V5h-2a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h2.4l.6-3H13V9a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r="1"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M3.5 8.5A3 3 0 0 1 6.5 5.5h11a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3Z"/><path d="m10.5 9.5 5 2.5-5 2.5Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mat-Riels Informatique — accueil">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18V7l7 7 7-7v11"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Mat<em>·</em>Riels</span>
+          <span class="brand-sub">Informatique</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="main-nav">
+          <li><a class="nav-link" data-nav="home" href="index.html">Accueil</a></li>
+          <li>
+            <a class="nav-link" data-nav="catalog" href="produits.html">Catalogue <svg class="icon"><use href="#i-chev-down"/></svg></a>
+            <div class="dropdown" id="navDropdown"></div>
+          </li>
+          <li><a class="nav-link" href="produits.html?cat=imprimantes">Imprimantes</a></li>
+          <li><a class="nav-link" data-nav="about" href="a-propos.html">À propos</a></li>
+          <li><a class="nav-link" data-nav="contact" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <form class="search-box" id="searchForm" role="search">
+          <input class="search-input" id="searchInput" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher un produit" autocomplete="off">
+          <button class="icon-btn" type="submit" aria-label="Rechercher"><svg class="icon"><use href="#i-search"/></svg></button>
+          <div class="search-pop" id="searchPop"></div>
+        </form>
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Ouvrir le panier">
+          <svg class="icon"><use href="#i-cart"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <form action="produits.html" method="get" role="search">
+        <div class="tool-search">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input type="search" name="q" placeholder="Rechercher un produit…" aria-label="Rechercher un produit">
+        </div>
+      </form>
+      <p class="m-title">Navigation</p>
+      <a class="m-link" href="index.html">Accueil <svg class="icon"><use href="#i-chev-right"/></svg></a>
+      <a class="m-link" href="produits.html">Catalogue <svg class="icon"><use href="#i-chev-right"/></svg></a>
+      <a class="m-link" href="produits.html?cat=imprimantes">Imprimantes <svg class="icon"><use href="#i-chev-right"/></svg></a>
+      <a class="m-link" href="a-propos.html">À propos <svg class="icon"><use href="#i-chev-right"/></svg></a>
+      <a class="m-link" href="contact.html">Contact <svg class="icon"><use href="#i-chev-right"/></svg></a>
+      <p class="m-title">Catégories</p>
+      <div class="m-cats" id="mobileCats"></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Boutique informatique · Alger, Algérie</span>
+          <h1>Ordinateurs, imprimantes &amp; accessoires <em class="text-accent">au meilleur prix</em>, livrés partout en Algérie.</h1>
+          <p class="lead">Matériel neuf et garanti des plus grandes marques — HP, Dell, Lenovo, Epson, Canon… — avec des prix affichés en dinars, sans surprise. Paiement à la livraison disponible.</p>
+          <div class="hero-cta">
+            <a class="btn btn-gold btn-lg" href="produits.html">Découvrir le catalogue <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn-ghost-gold btn-lg" href="produits.html?cat=imprimantes">Voir les imprimantes</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="num"><span data-count="58">58</span></div><div class="lbl">wilayas desservies</div></div>
+            <div class="hero-stat"><div class="num"><span data-count="5200">5 200</span>+</div><div class="lbl">clients satisfaits</div></div>
+            <div class="hero-stat"><div class="num"><span data-count="12">12</span> mois</div><div class="lbl">de garantie minimum</div></div>
+            <div class="hero-stat"><div class="num">24–72 h</div><div class="lbl">de livraison</div></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/images/hero.jpg" alt="Ordinateur portable, imprimante laser et écran disposés en studio" fetchpriority="high">
+          </div>
+          <div class="float-card fc-1"><svg class="icon"><use href="#i-truck"/></svg> Livraison <strong>58 wilayas</strong></div>
+          <a class="float-card fc-2" href="produit.html?id=asus-tuf-f15">
+            <svg class="icon"><use href="#i-cart"/></svg>
+            <span>ASUS TUF F15 · <strong>189 900 DA</strong></span>
+          </a>
+          <div class="float-card fc-3"><svg class="icon"><use href="#i-card"/></svg> <strong>Paiement</strong> à la livraison</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marques ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="mq-group">
+          <span>HP</span><span>Dell</span><span>Lenovo</span><span>ASUS</span><span>Acer</span><span>Canon</span><span>Epson</span><span>Brother</span><span>Logitech</span><span>TP-Link</span><span>Samsung</span><span>LG</span><span>Kingston</span><span>APC</span>
+        </div>
+        <div class="mq-group">
+          <span>HP</span><span>Dell</span><span>Lenovo</span><span>ASUS</span><span>Acer</span><span>Canon</span><span>Epson</span><span>Brother</span><span>Logitech</span><span>TP-Link</span><span>Samsung</span><span>LG</span><span>Kingston</span><span>APC</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Catégories ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Nos univers</span>
+            <h2>Tout le matériel informatique, au même endroit</h2>
+          </div>
+          <a class="btn btn-ghost" href="produits.html">Parcourir le catalogue <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="cat-grid" id="catGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Produits vedettes ===== -->
+    <section class="section" style="background:linear-gradient(180deg, transparent, rgba(201,162,75,.05) 30%, transparent)">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Sélection du moment</span>
+            <h2>Produits vedettes</h2>
+            <p class="head-note">Les références les plus commandées ce mois-ci par nos clients, à Alger comme dans les autres wilayas.</p>
+          </div>
+          <a class="btn btn-ghost" href="produits.html">Tout voir <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Bandeau imprimantes ===== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="promo-band reveal">
+          <div class="pb-bg"><img src="assets/images/banner-printers.jpg" alt="" loading="lazy"></div>
+          <div class="pb-content">
+            <span class="eyebrow">Offre de la semaine</span>
+            <h2>Jusqu'à <span class="text-accent">−15 %</span> sur une sélection d'imprimantes</h2>
+            <p>Laser, jet d'encre ou multifonction : équipez votre bureau ou votre foyer avec les meilleures références HP, Epson, Canon et Brother, testées une à une dans notre atelier.</p>
+            <span class="promo-code">Code <code>BIENVENUE10</code> — 10 % sur votre première commande</span>
+            <div><a class="btn btn-gold" href="produits.html?cat=imprimantes">Voir les imprimantes <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a></div>
+          </div>
+          <div class="pb-visual">
+            <img src="assets/images/products/epson-l3250.jpg" alt="Imprimante multifonction Epson EcoTank" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bons plans ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Bons plans</span>
+            <h2>Offres de la semaine</h2>
+            <p class="head-note">Stock limité — offres mises à jour chaque lundi matin.</p>
+          </div>
+        </div>
+        <div class="product-grid" id="promoGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Pourquoi nous ===== -->
+    <section class="section dark-band on-dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Pourquoi Mat-Riels</span>
+            <h2>Une expérience d'achat pensée pour l'Algérie</h2>
+          </div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-ico"><svg class="icon icon-lg"><use href="#i-truck"/></svg></div>
+            <h3>Livraison 58 wilayas</h3>
+            <p>Expédition sous 24 h depuis Alger et livraison en 24 à 96 h selon votre wilaya. Suivi par téléphone et SMS.</p>
+          </div>
+          <div class="feature-card reveal d1">
+            <div class="feature-ico"><svg class="icon icon-lg"><use href="#i-card"/></svg></div>
+            <h3>Paiement à la livraison</h3>
+            <p>Payez en espèces à la réception, ou par carte CIB / Edahabia. Aucun prépaiement obligatoire.</p>
+          </div>
+          <div class="feature-card reveal d2">
+            <div class="feature-ico"><svg class="icon icon-lg"><use href="#i-shield"/></svg></div>
+            <h3>Garantie 12 mois minimum</h3>
+            <p>Matériel neuf, scellé et garanti. Service après-vente assuré dans notre atelier de Bab Ezzouar.</p>
+          </div>
+          <div class="feature-card reveal d3">
+            <div class="feature-ico"><svg class="icon icon-lg"><use href="#i-headset"/></svg></div>
+            <h3>Conseils d'experts</h3>
+            <p>Des techniciens vous aident à choisir la configuration adaptée à votre budget, avant et après l'achat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Témoignages ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Ils nous font confiance</span>
+            <h2>Avis de nos clients</h2>
+          </div>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card reveal">
+            <span class="stars" aria-hidden="true"><span class="stars-fill" style="width:100%"></span></span>
+            <blockquote>« J'ai commandé une imprimante Epson L3250 un dimanche soir, livrée le mardi à Blida. Emballage soigné et prix correct par rapport au marché. »</blockquote>
+            <div class="testi-who">
+              <span class="testi-avatar">KB</span>
+              <div><div class="who-name">Karim B.</div><div class="who-meta">Blida · Epson EcoTank L3250</div></div>
+            </div>
+          </div>
+          <div class="testi-card reveal d1">
+            <span class="stars" aria-hidden="true"><span class="stars-fill" style="width:100%"></span></span>
+            <blockquote>« Le PC gamer assemblé par Mat-Riels tourne parfaitement depuis 8 mois. Ils ont pris le temps de me conseiller selon mon budget. »</blockquote>
+            <div class="testi-who">
+              <span class="testi-avatar">AZ</span>
+              <div><div class="who-name">Amina Z.</div><div class="who-meta">Alger · PC Gamer Titan</div></div>
+            </div>
+          </div>
+          <div class="testi-card reveal d2">
+            <span class="stars" aria-hidden="true"><span class="stars-fill" style="width:90%"></span></span>
+            <blockquote>« Service après-vente réactif : mon écran avait un pixel défectueux, remplacé en 48 h sans la moindre discussion. »</blockquote>
+            <div class="testi-who">
+              <span class="testi-avatar">YM</span>
+              <div><div class="who-name">Yacine M.</div><div class="who-meta">Sétif · Écran LG 24MP400</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="newsletter reveal">
+          <div>
+            <span class="eyebrow">Newsletter</span>
+            <h2>Recevez nos bons plans en avant-première</h2>
+            <p>Une seule newsletter par semaine : promotions, nouveautés et conseils d'entretien. Désinscription en un clic.</p>
+          </div>
+          <form class="nl-form" id="nlForm">
+            <input type="email" required placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail">
+            <button class="btn btn-gold" type="submit">Je m'abonne</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Mat-Riels Informatique — accueil">
+            <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18V7l7 7 7-7v11"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Mat<em>·</em>Riels</span><span class="brand-sub">Informatique</span></span>
+          </a>
+          <p>Matériel informatique neuf et garanti, à prix justes, livré dans les 58 wilayas depuis notre atelier de Bab Ezzouar.</p>
+          <div class="socials" style="margin-top:1.1rem">
+            <a href="#" aria-label="Facebook"><svg class="icon icon-sm"><use href="#i-facebook"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon icon-sm"><use href="#i-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon icon-sm"><use href="#i-youtube"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="produits.html?cat=portables">Ordinateurs portables</a></li>
+            <li><a href="produits.html?cat=bureau">PC de bureau</a></li>
+            <li><a href="produits.html?cat=imprimantes">Imprimantes</a></li>
+            <li><a href="produits.html?cat=ecrans">Écrans</a></li>
+            <li><a href="produits.html?cat=peripheriques">Périphériques</a></li>
+            <li><a href="produits.html?cat=composants">Composants</a></li>
+            <li><a href="produits.html?cat=reseau">Réseau &amp; énergie</a></li>
+            <li><a href="produits.html?cat=stockage">Stockage externe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="a-propos.html">À propos de nous</a></li>
+            <li><a href="contact.html#faq">Livraison &amp; tarifs</a></li>
+            <li><a href="contact.html#faq">Garantie &amp; SAV</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><svg class="icon"><use href="#i-pin"/></svg><span>Cité 200 logements, Bab Ezzouar 16110, Alger</span></li>
+            <li><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+213555123456">+213 (0) 555 12 34 56</a></li>
+            <li><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:contact@mat-riels.dz">contact@mat-riels.dz</a></li>
+            <li><svg class="icon"><use href="#i-clock"/></svg><span>Sam – Jeu : 9h00 – 18h00<br>Ven : 9h00 – 13h00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Mat-Riels Informatique — Tous droits réservés.</span>
+        <div class="pay-chips">
+          <span class="pay-chip">CIB</span>
+          <span class="pay-chip">Edahabia</span>
+          <span class="pay-chip">Espèces à la livraison</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Overlays partagés ===== -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Panier">
+    <div class="drawer-head">
+      <h2><svg class="icon"><use href="#i-cart"/></svg> Mon panier</h2>
+      <button class="icon-btn" id="drawerClose" type="button" aria-label="Fermer le panier" style="color:var(--ink)">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </aside>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut de page"><svg class="icon"><use href="#i-arrow-up"/></svg></button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
