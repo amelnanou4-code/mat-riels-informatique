@@ -390,16 +390,18 @@ document.addEventListener('DOMContentLoaded', () => {
       entries.forEach(en => {
         if (!en.isIntersecting) return;
         const el = en.target;
-        const target = parseFloat(el.dataset.count);
+        const target = parseFloat(el.dataset.count) || 0;
+        const final = () => { el.textContent = target.toLocaleString('fr-FR'); };
         const dur = 1400;
         const t0 = performance.now();
         const tick = now => {
           const k = Math.min(1, (now - t0) / dur);
           const eased = 1 - Math.pow(1 - k, 3);
-          el.textContent = Math.round(target * eased).toLocaleString('fr-FR');
-          if (k < 1) requestAnimationFrame(tick);
+          el.textContent = Math.max(0, Math.min(target, Math.round(target * eased))).toLocaleString('fr-FR');
+          if (k < 1) requestAnimationFrame(tick); else final();
         };
         requestAnimationFrame(tick);
+        setTimeout(final, dur + 400); // sécurité : la valeur finale est garantie
         cio.unobserve(el);
       });
     }, { threshold: .5 });
